@@ -14,3 +14,17 @@ A management information base (MIB) describes the structure of the management da
 _(x)_ Number indicates extension of parent OID. Specific OIDs can be queried [here](http://www.oid-info.com/).
 
 Build upon [MIB](https://tools.ietf.org/html/rfc1156#page-9) which contains the list of OIDs initially introduced. MIB-2 only comments on changes and new OIDs.
+
+### NetFlow
+A tool which mirrors all traffic (5 tuples) and analyses it on per flow level. Intensive on the switches but high accuracy for IP traffic. Supported by only a subset of switches. 
+
+### Flexible NetFlow
+An improvement atop of NetFlow which allows specifying which headers should be extracted. Allows for lower CPU overhead by decreasing the content volume to extract. 
+
+### sFlow
+Tool for sampling traffic on per-packet or per-flow base. Per-packet sampling suffers from non-representative view of the traffic: heavy hitters (flow of high volume) will contribute more to the samples. Per-flow sampling correct for this by sampling the same amount of packets independently of the size of the flow. 
+
+Lower CPU overhead due to hardware implementation in ASIC including by Broadcom, Mellanox, Intel, Marvell, Barefoot Networks, Cavium, and Innovium. Further detail aboutsupport by [Broadcom](https://blog.sflow.com/2015/02/broadcom-asic-table-utilization-metrics.html), [Mellanox](https://community.mellanox.com/docs/DOC-1433) and in [Linux](https://blog.sflow.com/2017/07/). Full list of supporting network equipment appears [here](https://sflow.org/products/network.php). 
+
+### IPFIX
+An [IETF standard](https://tools.ietf.org/html/rfc7011) developed on the basis of Cisco NetFlow Version 9. Supports structured **streaming ** telemetry: metrics are collected by Metering Processors and aggregated by an Exporter which streams them to a Collector. Integrated more diverse monitoring information compared to NetFlow and supports variable length fields.
