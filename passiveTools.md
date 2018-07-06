@@ -17,13 +17,13 @@ Built upon [MIB](https://tools.ietf.org/html/rfc1156#page-9) which contains the 
 
 Setting up an SNMP monitoring [procedure](./SNMP).
 
-### NetFlow
+### [NetFlow](https://www.cisco.com/c/en/us/products/collateral/ios-nx-os-software/ios-netflow/prod_white_paper0900aecd80406232.html)
 A tool which mirrors all traffic (5 tuples) and analyses it on per flow level. Intensive on the switches but high accuracy for IP traffic. Supported by only a subset of switches. 
 
 ### Flexible NetFlow
 An improvement atop of NetFlow which allows specifying which headers should be extracted. Allows for lower CPU overhead by decreasing the content volume to extract. 
 
-### sFlow
+### [sFlow](https://sflow.org/sFlowOverview.pdf)
 Tool for sampling traffic on per-packet or per-flow base. Per-packet sampling suffers from non-representative view of the traffic: heavy hitters (flow of high volume) will contribute more to the samples. Per-flow sampling correct for this by sampling the same amount of packets independently of the size of the flow. 
 
 Lower CPU overhead due to hardware implementation in ASIC including by Broadcom, Mellanox, Intel, Marvell, Barefoot Networks, Cavium, and Innovium. Further detail aboutsupport by [Broadcom](https://blog.sflow.com/2015/02/broadcom-asic-table-utilization-metrics.html), [Mellanox](https://community.mellanox.com/docs/DOC-1433) and in [Linux](https://blog.sflow.com/2017/07/). Full list of supporting network equipment appears [here](https://sflow.org/products/network.php). 
