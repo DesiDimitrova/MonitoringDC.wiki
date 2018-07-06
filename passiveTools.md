@@ -13,7 +13,9 @@ A management information base (MIB) describes the structure of the management da
 
 _(x)_ Number indicates extension of parent OID. Specific OIDs can be queried [here](http://www.oid-info.com/).
 
-Build upon [MIB](https://tools.ietf.org/html/rfc1156#page-9) which contains the list of OIDs initially introduced. MIB-2 only comments on changes and new OIDs.
+Built upon [MIB](https://tools.ietf.org/html/rfc1156#page-9) which contains the list of OIDs initially introduced. MIB-2 only comments on changes and new OIDs.
+
+Setting up an SNMP monitoring [procedure](./SNMP).
 
 ### NetFlow
 A tool which mirrors all traffic (5 tuples) and analyses it on per flow level. Intensive on the switches but high accuracy for IP traffic. Supported by only a subset of switches. 
