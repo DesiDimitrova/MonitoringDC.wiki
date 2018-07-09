@@ -1,7 +1,9 @@
 ### [SNMP](https://en.wikipedia.org/wiki/Simple_Network_Management_Protocol) (Simple Network Message Protocol)
 A management information base (MIB) describes the structure of the management data of a device subsystem. It uses a hierarchical namespace containing object identifiers (OID). Each OID identifies a variable that can be read or set via SNMP.
 
-[MIB-2](https://tools.ietf.org/html/rfc1213) defines SNMP variables (OID=1.3.6.1.2.1) and contains:
+#### Setting up SNMP monitoring [link](./SNMP).
+#### [MIB-2](https://tools.ietf.org/html/rfc1213) 
+Defines SNMP variables (OID=1.3.6.1.2.1) and builds upon [MIB](https://tools.ietf.org/html/rfc1156#page-9) which contains the list of initially introduced OIDs. MIB-2 comments on changes and new OIDs. List of OIDs:
 - System(1) [OIDs](https://tools.ietf.org/html/rfc1156#page-9)
 - Interfaces(2) [OIDs](https://tools.ietf.org/html/rfc1156#page-11)
 - IP(4) [OIDs](https://tools.ietf.org/html/rfc1156#page-26)
@@ -12,10 +14,6 @@ A management information base (MIB) describes the structure of the management da
 - SNMP(11) [OIDs](https://tools.ietf.org/html/rfc1213#page-8)
 
 _(x)_ Number indicates extension of parent OID. Specific OIDs can be queried [here](http://www.oid-info.com/).
-
-Built upon [MIB](https://tools.ietf.org/html/rfc1156#page-9) which contains the list of OIDs initially introduced. MIB-2 only comments on changes and new OIDs.
-
-Setting up an SNMP monitoring [procedure](./SNMP).
 
 ### [NetFlow](https://www.cisco.com/c/en/us/products/collateral/ios-nx-os-software/ios-netflow/prod_white_paper0900aecd80406232.html)
 A tool which mirrors all traffic (5 tuples) and analyses it on per flow level. Intensive on the switches but high accuracy for IP traffic. Supported by only a subset of switches. 
